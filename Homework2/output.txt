@@ -1,0 +1,4 @@
+$ ./greeter.sh Vladimir Trockij FBMF01
+Welcome, Vladimir Trockij from group FBMF01!
+$ ./greeter.sh OnlyTwo
+Error: Not enough arguments provided
