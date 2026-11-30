@@ -1,0 +1,50 @@
+[
+  {
+    "A": "75ep",
+    "B": "1-2ss",
+    "peaks_A": 624,
+    "peaks_B": 531,
+    "overlap_est": 196,
+    "jaccard_est": 0.2044
+  },
+  {
+    "A": "75ep",
+    "B": "5-6ss",
+    "peaks_A": 624,
+    "peaks_B": 2955,
+    "overlap_est": 106,
+    "jaccard_est": 0.0305
+  },
+  {
+    "A": "75ep",
+    "B": "14ss",
+    "peaks_A": 624,
+    "peaks_B": 658,
+    "overlap_est": 74,
+    "jaccard_est": 0.0613
+  },
+  {
+    "A": "1-2ss",
+    "B": "5-6ss",
+    "peaks_A": 531,
+    "peaks_B": 2955,
+    "overlap_est": 143,
+    "jaccard_est": 0.0428
+  },
+  {
+    "A": "1-2ss",
+    "B": "14ss",
+    "peaks_A": 531,
+    "peaks_B": 658,
+    "overlap_est": 74,
+    "jaccard_est": 0.0664
+  },
+  {
+    "A": "5-6ss",
+    "B": "14ss",
+    "peaks_A": 2955,
+    "peaks_B": 658,
+    "overlap_est": 144,
+    "jaccard_est": 0.0415
+  }
+]
